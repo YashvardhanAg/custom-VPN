@@ -6,7 +6,7 @@
       "remote_ip": "192.168.56.1"
     },
     {
-      "public_key": "./vpn-keys/client2-public.pem",
+      "public_key": "$PATH/client2-public.pem",
       "allowed_networks": ["10.8.0.3/32"],
       "remote_ip": "192.168.56.1"
     }
