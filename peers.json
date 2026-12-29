@@ -1,7 +1,7 @@
 {
   "peers": [
     {
-      "public_key": "./vpn-keys/peer-public.pem",
+      "public_key": "$PATH/client1-public.pem",
       "allowed_networks": ["10.8.0.2/32"],
       "remote_ip": "192.168.56.1"
     },
