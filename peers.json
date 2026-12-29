@@ -1,0 +1,14 @@
+{
+  "peers": [
+    {
+      "public_key": "./vpn-keys/peer-public.pem",
+      "allowed_networks": ["10.8.0.2/32"],
+      "remote_ip": "192.168.56.1"
+    },
+    {
+      "public_key": "./vpn-keys/client2-public.pem",
+      "allowed_networks": ["10.8.0.3/32"],
+      "remote_ip": "192.168.56.1"
+    }
+  ]
+}
